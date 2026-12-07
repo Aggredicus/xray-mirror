@@ -1,5 +1,7 @@
 # X-Ray Mirror
 
+**[Open the live demo](https://aggredicus.github.io/xray-mirror/)**
+
 **Created by: Hashem Al-Ghaili**
 
 See the skull, brain and anatomy under your own face, live in your browser through your webcam. The whole project is one file, `index.html`.
